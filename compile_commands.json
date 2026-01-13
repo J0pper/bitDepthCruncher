@@ -1,0 +1,20 @@
+[
+  {
+    "directory": "/home/jeppe/dev/c/bitDepthCruncher/builddir",
+    "command": "clang -Imain.p -I. -I.. -I../include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Wextra -Wpedantic -std=c23 -O0 -g -MD -MQ main.p/src_main.c.o -MF main.p/src_main.c.o.d -o main.p/src_main.c.o -c ../src/main.c",
+    "file": "../src/main.c",
+    "output": "main.p/src_main.c.o"
+  },
+  {
+    "directory": "/home/jeppe/dev/c/bitDepthCruncher/builddir",
+    "command": "clang -Imain.p -I. -I.. -I../include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Wextra -Wpedantic -std=c23 -O0 -g -MD -MQ main.p/src_image_loader.c.o -MF main.p/src_image_loader.c.o.d -o main.p/src_image_loader.c.o -c ../src/image_loader.c",
+    "file": "../src/image_loader.c",
+    "output": "main.p/src_image_loader.c.o"
+  },
+  {
+    "directory": "/home/jeppe/dev/c/bitDepthCruncher/builddir",
+    "command": "clang -Imain.p -I. -I.. -I../include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Wextra -Wpedantic -std=c23 -O0 -g -MD -MQ main.p/src_image_scale.c.o -MF main.p/src_image_scale.c.o.d -o main.p/src_image_scale.c.o -c ../src/image_scale.c",
+    "file": "../src/image_scale.c",
+    "output": "main.p/src_image_scale.c.o"
+  }
+]
